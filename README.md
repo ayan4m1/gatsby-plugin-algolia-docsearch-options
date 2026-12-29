@@ -31,4 +31,4 @@ Then add the following to your gatsby-config.js:
 
 It is recommended to source your API key from a "secret" location (i.e. not checked in to source control), and you should also use the read-only API key from Algolia for extra safety.
 
-For the full list of available options, refer to the [@docsearch/js documentation](https://docsearch.algolia.com/docs/api).
+For the full list of available options, refer to the [@docsearch/js documentation](https://docsearch.algolia.com/docs/packages/js/api-reference).

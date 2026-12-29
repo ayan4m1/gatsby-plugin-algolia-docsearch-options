@@ -24,7 +24,7 @@ Then add the following to your gatsby-config.js:
   options: {
     apiKey: process.env.API_KEY,
     indexName: 'changeme',
-    inputSelector: '#docsearch-input'
+    container: '#docsearch-input'
   }
 }
 ```

@@ -16,7 +16,7 @@ export const onRenderBody = (
     <link
       key="docsearch-css"
       rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/@docsearch/css@3"
+      href="https://cdn.jsdelivr.net/npm/@docsearch/css@5"
     />
   ]);
 
@@ -24,7 +24,7 @@ export const onRenderBody = (
     <script
       key="docsearch-js"
       type="text/javascript"
-      src="https://cdn.jsdelivr.net/npm/@docsearch/js@3"
+      src="https://cdn.jsdelivr.net/npm/@docsearch/js@5"
     />,
     <script
       key="docsearch-initiate"

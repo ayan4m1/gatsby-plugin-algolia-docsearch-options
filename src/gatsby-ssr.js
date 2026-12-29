@@ -34,12 +34,14 @@ export const onRenderBody = (
       type="text/javascript"
       dangerouslySetInnerHTML={{
         __html: stripIndent`
-        var observer = new MutationObserver(function (mutations, instance) {
-          var docSearchElem = document.querySelector('${container}');
+        const observer = new MutationObserver(function (mutations, instance) {
+          const docSearchElem = document.querySelector('${container}');
           if (docsearch && docSearchElem) {
             docsearch(${optionString});
             instance.disconnect();
             return;
+          } else {
+            console.error('Failed to initialize docsearch!');
           }
         });
         document.addEventListener("DOMContentLoaded", function() {

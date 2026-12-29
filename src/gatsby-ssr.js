@@ -4,9 +4,9 @@ export const onRenderBody = (
   { setHeadComponents, setPostBodyComponents },
   options
 ) => {
-  const { apiKey, indexName, container } = options;
+  const { apiKey, container } = options;
 
-  if (!apiKey || !indexName || !container) {
+  if (!apiKey || !container) {
     console.error(
       'Required option(s) not present for docsearch, skipping it...'
     );

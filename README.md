@@ -23,7 +23,7 @@ Then add the following to your gatsby-config.js:
   resolve: 'gatsby-plugin-algolia-docsearch-options',
   options: {
     apiKey: process.env.API_KEY,
-    indexName: 'changeme',
+    indices: ['changeme'],
     container: '#docsearch-input'
   }
 }

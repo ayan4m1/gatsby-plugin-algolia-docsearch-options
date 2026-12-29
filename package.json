@@ -20,7 +20,11 @@
     "build": "babel src --out-dir .",
     "watch": "babel -w src --out-dir .",
     "version": "auto-changelog -p -l 10 && git add CHANGELOG.md",
-    "prepare": "husky"
+    "prepare": "husky",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "url": "https://github.com/ayan4m1/gatsby-plugin-algolia-docsearch-options"
   },
   "engines": {
     "node": ">=20.x"
